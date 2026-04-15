@@ -1,0 +1,20 @@
+{
+  "name": "dev-env-project",
+  "version": "1.0.0",
+  "description": "Standardized development environment using Docker and Dev Containers",
+  "main": "app/app.js",
+  "scripts": {
+    "start": "node app/app.js",
+    "dev": "nodemon app/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["devcontainer", "docker", "devops"],
+  "author": "",
+  "license": "MIT"
+}
+
